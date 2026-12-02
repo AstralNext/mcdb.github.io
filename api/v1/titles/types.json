@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T00:11:10Z",
-  "total": 176474,
+  "generated_at": "2026-12-02T21:53:53Z",
+  "total": 176527,
   "types": [
     {
       "id": "mod",
       "label": "模组",
-      "count": 113010
+      "count": 113052
     },
     {
       "id": "resourcepack",
       "label": "资源包",
-      "count": 39325
+      "count": 39326
     },
     {
       "id": "modpack",
       "label": "整合包",
-      "count": 20063
+      "count": 20071
     },
     {
       "id": "minecraft_java_server",
       "label": "服务器",
-      "count": 2881
+      "count": 2883
     },
     {
       "id": "shader",
