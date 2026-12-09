@@ -1,14 +1,14 @@
 {
   "api": 1,
   "kind": "titles",
-  "generated_at": "2026-12-09T07:02:30Z",
-  "count": 177403,
+  "generated_at": "2026-12-09T22:41:27Z",
+  "count": 177518,
   "skipped": 0,
   "search": "title-fuzzy",
   "files": {
     "titles.pack.json": {
-      "bytes": 13868704,
-      "rows": 177403
+      "bytes": 13878048,
+      "rows": 177518
     },
     "types.json": {
       "bytes": 596,
