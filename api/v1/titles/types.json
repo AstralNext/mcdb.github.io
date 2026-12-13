@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T11:56:12Z",
-  "total": 177686,
+  "generated_at": "2026-12-13T04:48:34Z",
+  "total": 177767,
   "types": [
     {
       "id": "mod",
       "label": "模组",
-      "count": 113709
+      "count": 113784
     },
     {
       "id": "resourcepack",
       "label": "资源包",
-      "count": 39773
+      "count": 39776
     },
     {
       "id": "modpack",
       "label": "整合包",
-      "count": 20093
+      "count": 20096
     },
     {
       "id": "minecraft_java_server",
