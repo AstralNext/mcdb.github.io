@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T03:04:34Z",
-  "total": 177806,
+  "generated_at": "2026-12-16T14:44:45Z",
+  "total": 177877,
   "types": [
     {
       "id": "mod",
       "label": "模组",
-      "count": 113821
+      "count": 113891
     },
     {
       "id": "resourcepack",
       "label": "资源包",
-      "count": 39776
+      "count": 39777
     },
     {
       "id": "modpack",
