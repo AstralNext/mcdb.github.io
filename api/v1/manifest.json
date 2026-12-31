@@ -1,7 +1,7 @@
 {
   "api": 1,
   "kind": "i18n",
-  "generated_at": "2026-12-31T02:56:00Z",
+  "generated_at": "2026-12-31T11:26:26Z",
   "mcdb_version": "07394e7a58484046",
   "count": 181564,
   "shard_by": "id_prefix2_hex",
